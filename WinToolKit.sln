@@ -1,0 +1,27 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{BC8A1FFA-BEE3-4634-8014-F334798102B3}") = "WinToolKit", "WinToolKit.vcxproj", "{7FB9235D-2C0A-47E5-A029-1B2F0F5C1F71}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7FB9235D-2C0A-47E5-A029-1B2F0F5C1F71}.Debug|x64.ActiveCfg = Debug|x64
+		{7FB9235D-2C0A-47E5-A029-1B2F0F5C1F71}.Debug|x64.Build.0 = Debug|x64
+		{7FB9235D-2C0A-47E5-A029-1B2F0F5C1F71}.Debug|x86.ActiveCfg = Debug|Win32
+		{7FB9235D-2C0A-47E5-A029-1B2F0F5C1F71}.Debug|x86.Build.0 = Debug|Win32
+		{7FB9235D-2C0A-47E5-A029-1B2F0F5C1F71}.Release|x64.ActiveCfg = Release|x64
+		{7FB9235D-2C0A-47E5-A029-1B2F0F5C1F71}.Release|x64.Build.0 = Release|x64
+		{7FB9235D-2C0A-47E5-A029-1B2F0F5C1F71}.Release|x86.ActiveCfg = Release|Win32
+		{7FB9235D-2C0A-47E5-A029-1B2F0F5C1F71}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
